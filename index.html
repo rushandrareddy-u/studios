@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyOS — AI Study Planner</title>
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side" aria-label="Main navigation">
+    <div class="brand"><img src="assets/logo.svg" alt="" width="30" height="30"><b>StudyOS</b></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <button class="ghost" data-a="theme" aria-label="Toggle theme">◐ Theme</button>
+      <button class="ghost" data-a="help" aria-label="Keyboard shortcuts">⌨ Shortcuts</button>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="ghost burger" data-a="menu" aria-label="Open menu">☰</button>
+      <button class="searchbtn" data-a="palette" aria-label="Search or run command">Search or run a command <kbd>Ctrl K</kbd></button>
+      <span class="clock" id="clock" aria-live="off"></span>
+      <button class="ghost" data-a="timerpage" id="miniT" aria-label="Open timer"></button>
+      <button class="ghost bell" data-a="notifs" aria-label="Notifications">🔔<i id="nbadge"></i></button>
+      <button class="avatar" data-a="go" data-p="settings" aria-label="Profile and settings" id="avatar">S</button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="modal" class="overlay" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
